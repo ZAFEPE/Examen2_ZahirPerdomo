@@ -23,7 +23,10 @@ if (app.Environment.IsDevelopment())
 }
 
 app.UseHttpsRedirection();
+//dotnet ef migrations add InitialCreate /// para crear el codigo de la tabal
+//dotnet ef database update
 
+//dotnet build /// para ver errores y warnings
 app.UseAuthorization();
 
 app.MapControllers();
