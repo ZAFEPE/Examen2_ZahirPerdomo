@@ -1,3 +1,4 @@
+using Examen.API.Entities;
 using Microsoft.EntityFrameworkCore;
 
 namespace Examen.API.DataBase
@@ -8,6 +9,6 @@ namespace Examen.API.DataBase
         {
             
         }
-        // public DbSet<Producto> Productos { get; set; }
+        public DbSet<InventoryEntity> Herramientas { get; set; }
     }
 }

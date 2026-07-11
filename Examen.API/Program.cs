@@ -1,6 +1,6 @@
 using Microsoft.EntityFrameworkCore;
-using Scalar.AspNetCore; 
 using Examen.API.DataBase;
+using Scalar.AspNetCore; 
 
 var builder = WebApplication.CreateBuilder(args);
 //Add database service 
